@@ -1,0 +1,25 @@
+# Dataset
+sp500_daily.csv
+
+# The features dataset (engineered from the original one), 
+# that anfis_forecaster.py constructs
+features.csv
+# Python virtual environment
+.venv/
+
+anfis_forecaster copy.ipynb
+anfis-rules.png
+.DS_Store
+report/figures/learning_curve.png
+report/main.tex
+.gitignore
+report/figures/membership_functions.png
+report/figures/returns.png
+report/figures/rule_weights.png
+report/figures/target.png
+report/figures/test_forecasts.png
+report/main.pdf
+anfis_forecaster copy 2.ipynb
+
+# IEEE report (kept local)
+report_ieee/
